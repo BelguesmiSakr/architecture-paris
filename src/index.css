@@ -1,0 +1,36 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-paper: #faf8f4;
+  --color-paper-deep: #f1ede6;
+  --color-ink: #1c1a17;
+  --color-ink-soft: #4b4742;
+  --color-ink-faint: #8a847c;
+  --color-bronze: #8a7355;
+  --color-line: #ddd6cb;
+  --color-night: #100f0d;
+
+  --font-display: 'Cormorant Garamond', 'Georgia', serif;
+  --font-body: 'Inter', 'Helvetica Neue', sans-serif;
+
+  --tracking-cap: 0.28em;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-paper text-ink font-body antialiased;
+}
+
+::selection {
+  background-color: var(--color-bronze);
+  color: var(--color-paper);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
