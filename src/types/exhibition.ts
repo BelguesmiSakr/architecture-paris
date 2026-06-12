@@ -41,4 +41,6 @@ export interface Diptych extends CuratedGroup {
 /** Trio d'images en progression narrative. */
 export interface Triptych extends CuratedGroup {
   readonly photoIds: readonly [PhotoId, PhotoId, PhotoId]
+  /** Photo complémentaire affichée sous le triptyque. */
+  readonly companionPhotoId?: PhotoId
 }

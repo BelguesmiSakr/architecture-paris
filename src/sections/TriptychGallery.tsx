@@ -53,6 +53,17 @@ export function TriptychGallery() {
                 {triptych.reason}
               </p>
             </Reveal>
+
+            {triptych.companionPhotoId && (
+              <Reveal effect="up" delay={0.2} className="mt-12 flex justify-center">
+                <div className="w-full max-w-xs sm:max-w-sm">
+                  <Figure
+                    photo={getPhoto(triptych.companionPhotoId as SelectedPhotoId)}
+                    sizes="(min-width: 640px) 24rem, 100vw"
+                  />
+                </div>
+              </Reveal>
+            )}
           </article>
         ))}
       </div>

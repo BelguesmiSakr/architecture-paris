@@ -1,6 +1,6 @@
 # Analyse photographique — Architecture Parisienne · Regards Urbains
 
-**Corpus :** 161 photographies (`public/photos`) · **Sélection :** 35 images retenues pour l'exposition
+**Corpus :** 162 photographies (`public/photos`) · **Sélection :** 36 images retenues pour l'exposition
 
 **Date de l'analyse :** 11 juin 2026
 
@@ -10,7 +10,7 @@
 Chaque image a été évaluée sur onze critères : netteté, exposition, composition, intérêt architectural, narration visuelle, singularité, harmonie colorée, lignes directrices, symétrie, qualité artistique et valeur d'exposition. La note globale (sur 10) pondère la force plastique de l'image et sa contribution au récit curatorial — une excellente photographie peut être écartée si elle fait doublon avec une image plus forte de la même série.
 
 
-Le corpus couvre quatre campagnes de prises de vue : le château et l'église de Pierrefonds (16 mai) — pèlerinage utile chez Viollet-le-Duc, restaurateur de Notre-Dame —, Saint-Eustache et Notre-Dame (10 juin), le nouveau quartier néo-villageois et ses loggias (11 juin), puis la traversée des classiques parisiens, du Louvre à La Défense (11 juin).
+Le corpus couvre quatre campagnes de prises de vue : Pierrefonds (16 mai, écartée), Saint-Eustache et Notre-Dame (10 juin), le nouveau quartier néo-villageois et ses loggias (11 juin), puis la traversée des classiques parisiens, du Louvre à La Défense (11 juin). Une image supplémentaire (IMG_20260611_232654_131_222.jpeg, détail de tribune) a été intégrée hors corpus initial pour compléter la série d'ornement intérieur de Saint-Eustache.
 
 
 ## Classement général
@@ -36,12 +36,12 @@ Le corpus couvre quatre campagnes de prises de vue : le château et l'église de
 | 16 | 7.6 | `IMG_20260611_232822_956.jpg` | **RETENUE** |
 | 17 | 7.6 | `IMG_20260611_232826_283.jpg` | **RETENUE** |
 | 18 | 7.6 | `IMG_20260611_232848_812.jpg` | **RETENUE** |
-| 19 | 7.5 | `IMG_20260516_165729_229.jpg` | **RETENUE** |
+| 19 | 7.5 | `IMG_20260516_165729_229.jpg` | écartée |
 | 20 | 7.5 | `IMG_20260610_140643_944.jpg` | **RETENUE** |
 | 21 | 7.5 | `IMG_20260611_232852_128.jpg` | **RETENUE** |
 | 22 | 7.5 | `IMG_20260611_232853_718.jpg` | **RETENUE** |
-| 23 | 7.4 | `IMG_20260516_165150_977.jpg` | **RETENUE** |
-| 24 | 7.4 | `IMG_20260516_170929_915.jpg` | **RETENUE** |
+| 23 | 7.4 | `IMG_20260516_165150_977.jpg` | écartée |
+| 24 | 7.4 | `IMG_20260516_170929_915.jpg` | écartée |
 | 25 | 7.4 | `IMG_20260611_174027_755.jpg` | **RETENUE** |
 | 26 | 7.4 | `IMG_20260611_232639_165.jpg` | **RETENUE** |
 | 27 | 7.4 | `IMG_20260611_232658_602.jpg` | **RETENUE** |
@@ -95,7 +95,7 @@ Le corpus couvre quatre campagnes de prises de vue : le château et l'église de
 | 75 | 6.7 | `IMG_20260516_170217_054.jpg` | écartée |
 | 76 | 6.7 | `IMG_20260610_152302_003.jpg` | écartée |
 | 77 | 6.6 | `IMG_20260610_152345_217.jpg` | écartée |
-| 78 | 6.6 | `IMG_20260611_232622_037.jpg` | écartée |
+| 78 | 6.6 | `IMG_20260611_232622_037.jpg` | **RETENUE** |
 | 79 | 6.6 | `IMG_20260611_232635_391.jpg` | écartée |
 | 80 | 6.6 | `IMG_20260611_232816_796.jpg` | écartée |
 | 81 | 6.5 | `IMG_20260610_140627_069.jpg` | écartée |
@@ -129,7 +129,7 @@ Le corpus couvre quatre campagnes de prises de vue : le château et l'église de
 | 109 | 6.4 | `IMG_20260611_174212_956.jpg` | écartée |
 | 110 | 6.4 | `IMG_20260611_174524_763.jpg` | écartée |
 | 111 | 6.4 | `IMG_20260611_174544_402.jpg` | écartée |
-| 112 | 6.4 | `IMG_20260611_232615_486.jpg` | écartée |
+| 112 | 6.4 | `IMG_20260611_232615_486.jpg` | **RETENUE** |
 | 113 | 6.4 | `IMG_20260611_232629_522.jpg` | écartée |
 | 114 | 6.4 | `IMG_20260611_232631_970.jpg` | écartée |
 | 115 | 6.4 | `IMG_20260611_232732_987.jpg` | écartée |
@@ -170,7 +170,8 @@ Le corpus couvre quatre campagnes de prises de vue : le château et l'église de
 | 150 | 5.4 | `IMG_20260516_172342_393.jpg` | écartée |
 | 151 | 5.4 | `IMG_20260611_174555_668.jpg` | écartée |
 | 152 | 5.4 | `IMG_20260611_232617_943.jpg` | écartée |
-| 153 | 5.4 | `IMG_20260611_232654_131.jpg` | écartée |
+| 153 | 5.4 | `IMG_20260611_232654_131.jpg` | **RETENUE** |
+| — | — | `IMG_20260611_232654_131_222.jpeg` | **RETENUE** |
 | 154 | 5.4 | `IMG_20260611_232809_894.jpg` | écartée |
 | 155 | 5.3 | `IMG_20260516_172303_644.jpg` | écartée |
 | 156 | 5.0 | `IMG_20260516_165021_833.jpg` | écartée |
@@ -180,7 +181,7 @@ Le corpus couvre quatre campagnes de prises de vue : le château et l'église de
 | 160 | 1.2 | `IMG_20260610_140917_794.jpg` | écartée |
 | 161 | 1.2 | `IMG_20260610_141121_823.jpg` | écartée |
 
-## Les 35 images retenues
+## Les 36 images retenues
 
 ### 1. La Pyramide et deux silhouettes, tons assourdis — 9.0/10
 `IMG_20260611_232850_307.jpg`
@@ -308,12 +309,13 @@ Le corpus couvre quatre campagnes de prises de vue : le château et l'église de
 - **Faiblesses :** Street furniture at base
 - **Décision :** SELECTED — anchors the 'Couronnes' chapter in the final gallery alongside Sacré-Cœur.
 
-### 19. Chimère à contre-jour devant la fenêtre — 7.5/10
-`IMG_20260516_165729_229.jpg`
+### 19. Flamme de bronze dans la pénombre — 6.4/10
 
-- **Forces :** Dramatic silhouette of the chimera against pale glass, sculptural profile razor-sharp, gothic-revival atmosphere distilled into one figure
-- **Faiblesses :** Background window slightly blown
-- **Décision :** SELECTED — the most evocative sculpture image of the set; silhouette turns ornament into character, perfect for the Viollet-le-Duc narrative.
+`IMG_20260611_232615_486.jpg`
+
+- **Forces :** Puissant clair-obscur : la lampe de bronze à flamme ambrée rayonne contre un fond de colonnes gothiques sombres ; vitrail visible en arrière-plan ; atmosphère de veille intérieure
+- **Faiblesses :** Légère surexposition sur le verre de la flamme
+- **Décision :** RETENUE — ouverture du triptyque « L'ornement intérieur » ; la lumière artificielle comme contrepoint à la lumière naturelle des lancettes.
 
 ### 20. Croisée, voûtes et claire-voie en grand angle — 7.5/10
 `IMG_20260610_140643_944.jpg`
@@ -336,19 +338,29 @@ Le corpus couvre quatre campagnes de prises de vue : le château et l'église de
 - **Faiblesses :** Slight tilt
 - **Décision :** SELECTED — featured in the 'Couronnes' triptych of crowns against the sky.
 
-### 23. Galerie voûtée avec visiteur assis — 7.4/10
-`IMG_20260516_165150_977.jpg`
+### 23. Colonnes polychromes, ornement en gros plan — 6.6/10
 
-- **Forces :** Powerful one-point perspective, repeating vaults, lone figure gives scale and story, warm stone tones
-- **Faiblesses :** Visitor placement slightly off-axis, mild highlight clipping on courtyard
-- **Décision :** SELECTED — the strongest corridor study of the castle series: leading lines, rhythm and human scale combine into a genuinely narrative image.
+`IMG_20260611_232622_037.jpg`
 
-### 24. Voûte peinte et dorée en contre-plongée — 7.4/10
-`IMG_20260516_170929_915.jpg`
+- **Forces :** Surface frontale de pilastres couverts de peinture polychrome — or, vert, rouge sur fond sombre — ; motifs géométriques et floraux entrelacés ; abstraction quasi-textile ; couleur exceptionnelle
+- **Faiblesses :** Cadrage serré qui prive l'image de tout contexte spatial
+- **Décision :** RETENUE — cœur du triptyque « L'ornement intérieur » ; la couleur comme grammaire de l'édifice.
 
-- **Forces :** Looking straight up into gilded ribs and painted webs; radial composition, sumptuous color harmony, crisp detail
-- **Faiblesses :** Slight asymmetry in the radial center
-- **Décision :** SELECTED — the castle's polychrome imagination in a single upward gaze; pairs beautifully with the gothic vault studies of Paris.
+### 24. L'orgue à travers la tribune sculptée — 5.4/10
+
+`IMG_20260611_232654_131.jpg`
+
+- **Forces :** Profondeur de champ saisissante : tribune en flou net au premier plan, orgue monumental en pleine lumière au fond, rosace et lustre en perspective ; lecture spatiale remarquable
+- **Faiblesses :** Légère dominante froide dans les zones d'ombre ; mise au point délicate
+- **Décision :** RETENUE — fermeture du triptyque « L'ornement intérieur » ; la profondeur spatiale après la flamme et la couleur.
+
+### 24b. Détail de tribune : feuilles d'acanthe et arche — hors classement
+
+`IMG_20260611_232654_131_222.jpeg`
+
+- **Forces :** Gros plan sur les feuilles d'acanthe et fleurons sculptés de la tribune, arche gothique encadrant une lumière dorée au fond ; texture de la pierre, profondeur intimiste
+- **Faiblesses :** Résolution plus basse (1536×2048) ; image hors corpus initial
+- **Décision :** RETENUE — galerie finale ; complète la série de la tribune par son pendant sculptural close-up.
 
 ### 25. Pyramide de loggias bleues, frontal — 7.4/10
 `IMG_20260611_174027_755.jpg`
@@ -429,6 +441,18 @@ Le corpus couvre quatre campagnes de prises de vue : le château et l'église de
 
 
 ## Images écartées (126)
+
+**19. Chimère à contre-jour devant la fenêtre** — 7.5/10 · `IMG_20260516_165729_229.jpg`  
+Forces : Dramatic silhouette against pale glass, gothic-revival atmosphere. Faiblesses : Background window slightly blown.  
+Motif du rejet : Image forte mais liée exclusivement au corpus Pierrefonds, désormais écarté du parcours curatorial ; le triptyque « L'ornement intérieur » la remplace par des intérieurs parisiens.
+
+**23. Galerie voûtée avec visiteur assis** — 7.4/10 · `IMG_20260516_165150_977.jpg`  
+Forces : Powerful one-point perspective, repeating vaults, lone figure gives scale. Faiblesses : Visitor placement slightly off-axis.  
+Motif du rejet : Appartient au corpus Pierrefonds retiré de l'exposition ; remplacée par la série d'ornement intérieur de Saint-Eustache.
+
+**24. Voûte peinte et dorée en contre-plongée** — 7.4/10 · `IMG_20260516_170929_915.jpg`  
+Forces : Looking straight up into gilded ribs and painted webs; radial composition, sumptuous color. Faiblesses : Slight asymmetry.  
+Motif du rejet : Appartient au corpus Pierrefonds retiré de l'exposition ; remplacée par les colonnes polychromes de Saint-Eustache.
 
 **31. Saint-Eustache, croisée et roses** — 7.3/10 · `IMG_20260610_140038_012.jpg`  
 Forces : Two roses in one frame, layered arcades. Faiblesses : Slightly darker, busier than #46.  
